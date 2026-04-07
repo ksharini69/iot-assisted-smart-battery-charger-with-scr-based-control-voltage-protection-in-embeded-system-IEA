@@ -1,0 +1,2 @@
+# iot-assisted-smart-battery-charger-with-scr-based-control-voltage-protection-in-embeded-system-IEA
+IoT-assisted smart battery charger using SCR control with voltage &amp; temperature protection. Monitors battery in real-time, classifies conditions, and prevents overcharging. Automatically switches charging modes and uploads data to cloud for remote monitoring, ensuring safe, efficient, and intelligent battery management.
